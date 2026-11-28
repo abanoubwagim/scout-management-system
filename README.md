@@ -1,3 +1,6 @@
+Status: v1 prototype (2025), archived.
+This backend was built as a local prototype for a scout group. A production rebuild with updated policies is being developed separately. This repository is kept for reference.
+
 # Scout System
 
 Backend API for managing the scout group at Mar Mena Church. It covers member registration, attendance tracking, late-fee calculations, activity scheduling, and WhatsApp notifications.
